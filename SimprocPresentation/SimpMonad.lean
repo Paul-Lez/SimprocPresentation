@@ -1,5 +1,7 @@
 import Mathlib
 
+open Lean Elab Meta Simp
+
 def printExpressions (e : Expr) : SimpM Step := do
   Lean.logInfo m!"{e}"
   return .continue
